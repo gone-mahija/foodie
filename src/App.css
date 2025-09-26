@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  margin: 3px 30px;
+}
+
+ul {
+  align-content: space-between;
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  align-items:end ;
+  margin-left: 50px;
+  padding: 3px;
+  
+
+}
+
+li {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  align-content: space-between;
+  justify-content: center;
+
+}
+
+.card-component {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.categories-list {
+  width: 1px;
+ 
+}
+
+img {
+  border: 1px solid red;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+}
